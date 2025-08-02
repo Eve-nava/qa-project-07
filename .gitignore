@@ -1,0 +1,14 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos de PyCharm
+.idea/
+
+# Archivos de prueba
+__pycache__/
+*.pyc
+
+# Otros temporales
+.DS_Store
+.env
